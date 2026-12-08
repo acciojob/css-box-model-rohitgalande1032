@@ -1,16 +1,59 @@
 <!DOCTYPE html>
-
-<html>
-
+<html lang="en">
 <head>
-	<link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css Box Model Design</title>
+    <style>
+        .margin-box{
+            border: 2px solid black;
+            margin: 20px;
+        }
+
+        .border{
+            border: 15px solid blue;
+            margin: 20px;
+            background-color: blue;
+            font-size: larger;
+            color: white;
+        }
+
+        .lightblue{
+            border: 10px solid aquamarine;
+            padding: 50px;
+            background-color: aquamarine;
+            color: black;
+            margin: 20px;
+        }
+
+        .outer-demo{
+            border: 2px solid black;
+        }
+
+        .inner-demo{
+            border: 2px dotted black;
+            width: 300px;
+            height: 100px;
+            margin: 90px;
+        }
+
+        .color{
+            margin-left: 220px;
+        }
+    </style>
 </head>
-
 <body>
-	<!-- the entire body must be written by student -->
-    <script type="text/javascript" src="./script.js">
-</script>
-
+    <div class="margin-box">
+        <span>margin 20px</span>
+        <div class="border">border 15px solid blue
+            <div class="lightblue">
+                <span>padding 50px</span>
+                <span class="color">color lightblue</span>
+                <div class="outer-demo">
+                <div class="inner-demo"><span>This is a demo of box model try to replicate this box model in Html and Css and try to pass all the test cases.</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
 </body>
-
 </html>
